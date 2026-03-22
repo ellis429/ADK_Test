@@ -4,6 +4,7 @@
 # Go 編譯產出
 *.exe
 *.out
+ADK-project
 
 # IDE
 .idea/
