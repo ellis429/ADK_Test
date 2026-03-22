@@ -1,0 +1,10 @@
+# 環境變數（包含敏感資訊，不要提交至 git）
+.env
+
+# Go 編譯產出
+*.exe
+*.out
+
+# IDE
+.idea/
+.vscode/
